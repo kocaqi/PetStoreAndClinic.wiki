@@ -19,6 +19,7 @@ After having been presented to some project requirements, we gathered to discuss
 * Megi Ahmeti – User Interface Requirements (receptionist, doctor, manager, and administrator pages).
 * Romina Muraçi – Learnability; Accessibility; Efficiency; Memorability; Errors; Satisfaction; Capacity; Availability; Latency; Monitoring. 
 * Stela Brinja – Maintenance; Operations; Standards Compliance; Portability; Security; Protection; Authorization and Authentication.
+
 All group members are pleased to write down their work and provide it to the group leader before Friday.
 
 # **_Week 03_**
