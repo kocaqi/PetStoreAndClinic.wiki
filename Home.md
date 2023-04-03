@@ -10,7 +10,16 @@ During the first week, no tasks were assigned to any member of the group specifi
 
 _[April 3rd - April 9th, 2023]_
 
-[Weekly Report Goes here]
+After having been presented to some project requirements, we gathered to discuss upon them and divided the work for this week as follows:
+* Albi Ceci – start working with the front-end development of the project.
+* Arjeta Sinaj – Project Overview; Purpose and Scope of this Specification; Product/Service Description; Product Context.
+* Kledi Haxhimali – User Characteristics; Assumptions; Constraints; Dependencies.
+* Kleo Kocaqi – Provide as many functional requirements as possible; User Interface Requirements (login and client pages).
+* Mauricio Spaho – Provide as many functional requirements as possible.
+* Megi Ahmeti – User Interface Requirements (receptionist, doctor, manager, and administrator pages).
+* Romina Muraçi – Learnability; Accessibility; Efficiency; Memorability; Errors; Satisfaction; Capacity; Availability; Latency; Monitoring. 
+* Stela Brinja – Maintenance; Operations; Standards Compliance; Portability; Security; Protection; Authorization and Authentication.
+All group members are pleased to write down their work and provide it to the group leader before Friday.
 
 # **_Week 03_**
 
