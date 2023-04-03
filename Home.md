@@ -4,7 +4,7 @@ Welcome to the PetStoreAndClinic wiki!
 
 _[March 27th - April 2nd, 2023]_
 
-[Weekly Report Goes here]
+During the first week, no tasks were assigned to any member of the group specifically, but rather it was a week of discussion regarding what software we were going to build, the name of the software, what will be included in it, a name for the group and a group logo. After a week of discussions, we decided that we were going to build a website that can be used to manage a Veterinarian Hospital. We decided on the different roles and what each user has permission to do in general. The name of the Project will be PetStoreAndClinic. The name for the group was decided to be "Byte Squad" and a logo was also provided, which is uploaded. More details on the project will be discussed in the upcoming weeks. Also, some details are posted in the ReadME file. 
 
 # **_Week 02_**
 
