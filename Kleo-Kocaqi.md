@@ -4,13 +4,13 @@ This is the Wiki of Kleo Kocaqi.
 
 _[March 27th - April 2nd, 2023]_
 
-[Weekly Report Goes here]
+During the first week, we all discussed as a group the software idea, its purpose, to whom it would be helpful, what it should include, the type of users that can use the software, and the group name. I gave my contribution in the group discussions.
 
 # **_Week 02_**
 
 _[April 3rd - April 9th, 2023]_
 
-[Weekly Report Goes here]
+My job for the week was to provide as many functional requirements as possible along with another group member. Also, I provided the User Interface Requirements for the login and client pages. I tried to do my best and merged the functional requirements the I had provided with my friend's and also provided a detailed information for the User Interface Requirements of the login and client pages. 
 
 # **_Week 03_**
 
