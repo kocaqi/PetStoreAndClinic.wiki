@@ -4,13 +4,13 @@ This is the Wiki of Albi Ceci.
 
 _[March 27th - April 2nd, 2023]_
 
-[Weekly Report Goes here]
+Took part in deciding group name, and also deciding the user types and each of their responsibilties.
 
 # **_Week 02_**
 
 _[April 3rd - April 9th, 2023]_
 
-[Weekly Report Goes here]
+Start working on the front-end of the application. Firstly, decided how we would handle routes, and since we requrie a user to login and a specific user type can’t have access to all of the routes, created a custom secureRoute component which which takes into account the user type and login status. Also create a login page and homepage, without styling, which will be added at a later time. Lastly, decided that for user authentication we would use cookies, namely the session_id cookie, which will be created at the time of login and terminated at the time of logout, and the access_token cookie, which will the the base64 of credentials. Both of these cookies will be used by the authenticateUser function which gets played at every page load, and return the user data, out of which the user type would be most important. If the access_token doesn’t match any of the users on the database, or the session_id has expired or doesn’t exist, the user will be redirected to the login page.
 
 # **_Week 03_**
 
