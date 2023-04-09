@@ -4,13 +4,13 @@ This is the Wiki of Stela Brinja.
 
 _[March 27th - April 2nd, 2023]_
 
-[Weekly Report Goes here]
+During the first week, I, as all the other team members, was not assigned any task. This is because we only discussed about the software we were going to build, the name of the software, what will be included in it, a name for the group and a group logo. I actively partook in the discussion of the subjects mentioned above, presenting my ideas.
 
 # **_Week 02_**
 
 _[April 3rd - April 9th, 2023]_
 
-[Weekly Report Goes here]
+During the second week we were introduced to some of the project's requirements. My job for this week was to present requirements for the maintenance of the software; present some operations that could be carried out inside of this system; show how this software is in compliance with existing standards; present requirements about its portability. Also provide some of the requirements considering the security and protection of the system and the data it contains. Last but not least I presented some requirements about Authorization and Authentication. 
 
 # **_Week 03_**
 
