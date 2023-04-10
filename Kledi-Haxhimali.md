@@ -4,7 +4,7 @@ This is the Wiki of Kledi Haxhimali.
 
 _[March 27th - April 2nd, 2023]_
 
-[Weekly Report Goes here]
+There was a week of deliberation focused on determining the nature of the software we were planning to create, selecting a suitable name for it, deciding its key features, identifying a name for our team, and designing a logo to represent us. Ultimately, we agreed on naming our project "PetStoreAndClinic," while settling on the name "Byte Squad" for our group. Additionally, we created a logo for our team, which has been uploaded.
 
 # **_Week 02_**
 
