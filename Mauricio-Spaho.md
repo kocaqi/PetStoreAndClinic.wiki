@@ -4,13 +4,20 @@ This is the Wiki of Mauricio Spaho.
 
 _[March 27th - April 2nd, 2023]_
 
-[Weekly Report Goes here]
+[At the first week, we all met to give our ideas about the software we were going to built, the name of the software, team name and a logo that will represent us. After the discussion with group, we come up with a idea to built a website that can be used to manage a Veterinarian Hospital. We decided that the name of the project will be "PetStoreAndClinic". We decided that the name of the group will be "Byte Squad" and the logo that is going to represent us is uploaded too.]
 
 # **_Week 02_**
 
 _[April 3rd - April 9th, 2023]_
 
-[Weekly Report Goes here]
+[This week, my job was to provide as many requirements as possible. I started by building a table that has requirements for:
+Administrator
+Manager
+Client
+Receptionist 
+Doctor
+Website
+Also, the table provide Number of requirement, Comment for each requirement, Priority for each requirement, Date and Approved]
 
 # **_Week 03_**
 
