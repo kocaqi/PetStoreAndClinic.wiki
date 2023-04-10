@@ -12,7 +12,27 @@ Moving forward, the team will focus on their respective parts of the project and
 
 _[April 3rd - April 9th, 2023]_
 
-[Weekly Report Goes here]
+[During the second week of the project, Byte Squad focused on the user experience requirements of the software. As part of my assigned tasks, I presented the following requirements:
+
+Learnability: The software should be designed with a focus on ease of learning, so that users can quickly and easily understand how to use it.
+
+Accessibility: The software should be accessible to all users, regardless of any physical or cognitive disabilities they may have.
+
+Efficiency: The software should be designed to be efficient, allowing users to complete tasks quickly and with minimal effort.
+
+Memorability: The software should be designed to be memorable, so that users can quickly recall how to perform specific tasks even after a period of inactivity.
+
+Errors: The software should be designed to minimize errors, both in terms of preventing user errors and providing clear error messages when errors do occur.
+
+Satisfaction: The software should be designed to provide a satisfying user experience, with features and functionality that meet users' needs and preferences.
+
+Capacity: The software should be designed to handle a large volume of data and users, without compromising on performance or stability.
+
+Availability: The software should be designed to be highly available, with minimal downtime or disruptions to service.
+
+Latency: The software should be designed to minimize latency, so that users can perform tasks quickly and without delays.
+
+Monitoring: The software should be designed with monitoring and reporting tools, so that the team can quickly identify and resolve any issues that may arise.]
 
 # **_Week 03_**
 
