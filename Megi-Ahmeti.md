@@ -10,7 +10,7 @@ The first week,during our meetings we discussed regarding what software we were 
 
 _[April 3rd - April 9th, 2023]_
 
-My contribution for this week was to provide as many User Interface Requirements, which in our case could be grouped in 4 main interfaces. I decided that for a PetshopAndClinic the interfaces needed except the login one were: Receptionist Interface, Doctor Interface, Manager Interface and Administrator pages. 
+My contribution for this week assigned by the group leader was to provide as many User Interface Requirements, which in our case could be grouped in 4 main interfaces. I decided that for a PetshopAndClinic the interfaces needed except the login one were: Receptionist Interface, Doctor Interface, Manager Interface and Administrator pages. 
 
 # **_Week 03_**
 
