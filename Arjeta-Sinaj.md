@@ -4,13 +4,17 @@ This is the Wiki of Arjeta Sinaj.
 
 _[March 27th - April 2nd, 2023]_
 
-[Weekly Report Goes here]
+During this week, the only task for our group was finding the software we were going to construct, as well as a group name and the logo. At the end of the week we came up with the idea of building both a Veterinarian Hospital and a Pet Store named PetStoreAndClinic.
+I contributed and collaborated with team members during our long discussions expressing my ideas.
+
 
 # **_Week 02_**
 
 _[April 3rd - April 9th, 2023]_
 
-[Weekly Report Goes here]
+During this week, we determined the tasks for each member of the group. 
+My task was to create the project overview, purpose and scope of this specification. Also, I had to provide a detailed and informative Product/Service Description giving a clear understanding of what the product or service will maintain. Finally, I defined the Product Context describing the product we are offering and the needs of the market. 
+
 
 # **_Week 03_**
 
