@@ -4,7 +4,9 @@ This is the Wiki of Romina Muraçi.
 
 _[March 27th - April 2nd, 2023]_
 
-[Weekly Report Goes here]
+[ During this week we decided to build a software for a pet store and clinic. Firstly, we decided to name our group "Byte Squad" we also designed a unique logo for our team.
+Byte Squad began its pet store and clinic software engineering project by dividing the project. Each team member was assigned a specific work to create our software for petstoreclinic.
+Moving forward, the team will focus on their respective parts of the project and work closely together to ensure success.]
 
 # **_Week 02_**
 
