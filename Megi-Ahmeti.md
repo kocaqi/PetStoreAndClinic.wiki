@@ -4,13 +4,13 @@ This is the Wiki of Megi Ahmeti.
 
 _[March 27th - April 2nd, 2023]_
 
-[Weekly Report Goes here]
+The first week,during our meetings we discussed regarding what software we were going to build, the name, what will be included in it, a name for the group and a group logo. After that, we decided that we were going to build a website that can be used to manage a Veterinarian Hospital. We decided on the different roles and what each user has permission to do in general. The name of the Project will be PetStoreAndClinic.I gave my contribution during the discussions.
 
 # **_Week 02_**
 
 _[April 3rd - April 9th, 2023]_
 
-[Weekly Report Goes here]
+My contribution for this week was to provide as many User Interface Requirements, which in our case could be grouped in 4 main interfaces. I decided that for a PetshopAndClinic the interfaces needed except the login one were: Receptionist Interface, Doctor Interface, Manager Interface and Administrator pages. 
 
 # **_Week 03_**
 
