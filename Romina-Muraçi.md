@@ -19,7 +19,9 @@ Overall we  presented the  requirements for the software system. The team will n
 
 _[April 10th - April 16th, 2023]_
 
-[Weekly Report Goes here]
+During this week Byte Squad decided to work on the user scenarios for the software. As a part of my assigned tasks, i presented three user scenarios: apply bills to a client, update a user’s information, transfer an employee to another shop/location. . I provided also the description, extension and user case. For the user scenarios extension i provided the steps in alphabetical order to be executed step by step with all their conditions.
+In the user case part i provided the name, summary, actor, description, precondition, alternatives and post conditions. 
+Overall we  presented the user scenarios for the software system. The team will now continue to work collaboratively to ensure that this software is implemented effectively and efficiently.  
 
 # **_Week 04_**
 
