@@ -27,7 +27,7 @@ Several dependencies were identified that would impact the development and imple
 
 # **_Week 03_**
 
-_[April 10th - April 16th, 2023]_
+This week I have worked with some scenarios. the scenarios were: "View the manager’s profile", "Add a new doctor" and "View the doctor’s profile". Firstly I described what the scenario does which is followed by the extended information and the steps that the user must follow. After I have created a table for each scenario where I have written the name, summary, and actor of each scenario followed by a brief description and how the scenario change after the user follows the steps. This is done for all scenarios.
 
 [Weekly Report Goes here]
 
