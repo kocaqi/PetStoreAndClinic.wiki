@@ -22,6 +22,8 @@ After having been presented to some project requirements, we gathered to discuss
 
 All group members are pleased to write down their work and provide it to the group leader before Friday.
 
+**_Update:_** All members delivered their work on time.
+
 # **_Week 03_**
 
 _[April 10th - April 16th, 2023]_
@@ -61,6 +63,8 @@ Each team member, except Albi Ceci who will once again work on the front-end dev
 * Megi Ahmeti – Work on user scenarios 13, 14, and 15;
 * Romina Muraçi – Work on user scenarios 16, 17, and 18.
 * Stela Brinja – Work on user scenarios 19, 20, and 21.
+
+**_Update:_** Some group members delivered their work very late, therefore the upload of the user case tables was impossible. However, all the works were delivered before the weekly presentation in class and the job was well done.
 
 # **_Week 04_**
 
