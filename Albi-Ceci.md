@@ -16,7 +16,7 @@ Start working on the front-end of the application. Firstly, decided how we would
 
 _[April 10th - April 16th, 2023]_
 
-[Weekly Report Goes here]
+This week I work on setting up logic for different user roles. I decided we would do this by using another cookie called user, which will contain the user information in JSON format, where the main info would be the user role. I set it up in such a way that this cookie will get updated on every page load that goes through the secure route component. I also finished setting up logic for the main menu, which will be largely different depending on the user role.
 
 # **_Week 04_**
 
