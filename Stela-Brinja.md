@@ -16,13 +16,13 @@ During the second week we were introduced to some of the project's requirements.
 
 _[April 10th - April 16th, 2023]_
 
-[Weekly Report Goes here]
+My job assigned for week 03 was about user scenarios. I had three user scenarios : “Update a pet’s information”, “Client leaves feedback”, “User logs out”.  For each of them I did a description, extension which is a detailed explanation of what each one does, and user cases. All of these is done to ensure that the final product or service is user-centered and meets the needs of the target audience.
 
 # **_Week 04_**
 
 _[April 17th - April 23rd, 2023]_
 
-[Weekly Report Goes here]
+During week 4 we reviewed the existing user scenarios and decided to change some of them. The new user scenarios assigned to me were: “Client books an appointment”, “View feedback left by the clients”,  “User logs out”. I did description, extension, user cases and activity diagrams for each of them.
 
 # **_Week 05_**
 
