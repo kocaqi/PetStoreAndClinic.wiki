@@ -23,13 +23,13 @@ Also, the table provide Number of requirement, Comment for each requirement, Pri
 
 _[April 10th - April 16th, 2023]_
 
-[Weekly Report Goes here]
+[During the third week, I was assigned to work on 3 user scenarios which are: “View the client’s profile”, “Add a new pet” and “View the pet’s information”. For each of these three scenarios I had to provide the description, extension, and user case.  ]
 
 # **_Week 04_**
 
 _[April 17th - April 23rd, 2023]_
 
-[Weekly Report Goes here]
+[During the fourth week, I was assigned with some other user scenarios since we as a group decided that there should be some changes in the user scenarios. After deciding the new user scenarios, mine three was: “Fire an employee”, “Add a new pet”, “Search for a pet”. For each of these three scenarios I again had to provide the description, extension, user case and activity diagram. (For the activity diagram I used the website “draw.io”) ]
 
 # **_Week 05_**
 
