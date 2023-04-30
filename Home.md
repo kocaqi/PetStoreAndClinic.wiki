@@ -70,7 +70,49 @@ Each team member, except Albi Ceci who will once again work on the front-end dev
 
 _[April 17th - April 23rd, 2023]_
 
-[Weekly Report Goes here]
+We decided to change the user scenarios a bit and therefore have 18 user scenarios instead of 21:
+
+1. User logs in
+2. User views their profile
+3. User edits their information
+4. Create a new user
+5. Search for a user
+6. Edit a searched user's information
+7. Fire an employee
+8. Add a new pet
+9. Search for a pet
+10. Edit a searched pet's information
+11. Add products to a client/pet
+12. Generate a bill for a client/pet
+13. Add medical products to a pet
+14. Transfer an employee
+15. Client leaves feedback
+16. The client books an appointment
+17. View feedback left by the clients
+18. User logs out
+
+Members who are assigned any user scenario should provide its description, extension, user case, and activity diagram.
+
+We also decided that there should be 6 use case diagrams:
+
+1. Basic Operations
+2. Relationship between the receptionist and client/pet
+3. Relationship between the manager and receptionist/doctor
+4. Relationship between the administrator and the staff
+5. Book an appointment
+6. Leave feedback
+
+**Tasks Assigned:** 
+* Albi Ceci – try to finish the front-end development of the project;
+* Arjeta Sinaj – Work on user scenarios 1, 2, and 3;
+* Kledi Haxhimali – Work on user scenarios 4, 5, and 6;
+* Kleo Kocaqi – Work on the Use Case Diagrams;
+* Mauricio Spaho – Work on user scenarios 7, 8, and 9;
+* Megi Ahmeti – Work on user scenarios 10, 11, and 12;
+* Romina Muraçi – Work on user scenarios 13, 14, and 15.
+* Stela Brinja – Work on user scenarios 16, 17, 18.
+
+**_Update:_** All members delivered their work on time and the job was well done.
 
 # **_Week 05_**
 
