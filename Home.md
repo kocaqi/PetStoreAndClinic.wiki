@@ -118,7 +118,7 @@ We also decided that there should be 6 use case diagrams:
 
 _[April 24th - April 30th, 2023]_
 
-[Weekly Report Goes here]
+Since all members had to go through midterm exams this week, no tasks were assigned to any team member.
 
 # **_Week 06_**
 
