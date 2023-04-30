@@ -124,7 +124,26 @@ Since all members had to go through midterm exams this week, no tasks were assig
 
 _[May 1st - May 7th, 2023]_
 
-[Weekly Report Goes here]
+Firstly, we discussed the State Diagrams, and we decided that there should be 6 state diagrams, as follows:
+ 
+1. Appointment
+2. Client
+3. Receptionist
+4. Doctor
+5. Manager
+6. Feedback
+ 
+Secondly, we discussed the Data Flow Diagrams. Since there are five types of users in our software, then there should be fifteen Data Flow Diagrams, three for each user (DFD0, DFD1, and DFD2 for each).
+
+**Tasks Assigned:** 
+* Albi Ceci – continue working with the frontend development of the software; provide DFDs for the Client;
+* Arjeta Sinaj – provide DFDs for the Receptionist;
+* Kledi Haxhimali – provide the sate diagrams for booking an appointment, for the client, and for the doctor;
+* Kleo Kocaqi – start working on the backed development of the software;
+* Mauricio Spaho – provide the state diagrams for the receptionist, the manager, and for leaving a feedback;
+* Megi Ahmeti – provide DFDs for the doctor;
+* Romina Muraçi – provide DFDs for the manager;
+* Stela Brinja – provide DFDs for the administrator;
 
 # **_Week 07_**
 
