@@ -29,19 +29,19 @@ _[April 10th - April 16th, 2023]_
 
 _[April 17th - April 23rd, 2023]_
 
-[During the fourth week, I was assigned with some other user scenarios since we as a group decided that there should be some changes in the user scenarios. After deciding the new user scenarios, mine three was: “Fire an employee”, “Add a new pet”, “Search for a pet”. For each of these three scenarios I again had to provide the description, extension, user case and activity diagram. (For the activity diagram I used the website “draw.io”) ]
+[During the fourth week, I was assigned with some other user scenarios since we as a group decided that there should be some changes in the user scenarios. After deciding the new user scenarios, mine three was: “Fire an employee”, “Add a new pet”, “Search for a pet”. For each of these three scenarios I again had to provide the description, extension, user case and activity diagram. (For the activity diagram I used the website “draw.io” in UML format) ]
 
 # **_Week 05_**
 
 _[April 24th - April 30th, 2023]_
 
-[Weekly Report Goes here]
+[This week was the Midterm Exams week, so nothing was assigned to me during this week]
 
 # **_Week 06_**
 
 _[May 1st - May 7th, 2023]_
 
-[Weekly Report Goes here]
+[During the sixth week, I was assigned to work on State Diagrams for the Receptionist, for the Manager, and for Leaving a Feedback. For each of these users I had to make a request to create those users and make an idle for them. Every user have these same idles: do/Update, do/Delete, do/Contact and do/Change Password. Also every State Diagram is in UML format.]
 
 # **_Week 07_**
 
