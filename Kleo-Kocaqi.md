@@ -10,13 +10,13 @@ During the first week, we all discussed as a group the software idea, its purpos
 
 _[April 3rd - April 9th, 2023]_
 
-My job for the week was to provide as many functional requirements as possible along with another group member. Also, I provided the User Interface Requirements for the login and client pages. I tried to do my best and merged the functional requirements the I had provided with my friend's and also provided a detailed information for the User Interface Requirements of the login and client pages. 
+My job for the week was to provide as many functional requirements as possible along with another group member. Also, I provided the User Interface Requirements for the login and client pages. I tried to do my best, merged the functional requirements I had provided with my friend's, and provided detailed information for the User Interface Requirements of the login and client pages. 
 
 # **_Week 03_**
 
 _[April 10th - April 16th, 2023]_
 
-[Weekly Report Goes here]
+This week, I had to provide the description, extension, and user case for user scenarios 07, 08, and 09 (Add a new receptionist, View the receptionist's profile, and Add a new pet). I tried to do my best and delivered my work on time to the group. Also, I provided the Domain Requirements of the project. After finishing my job for the week, I started collecting the works of other group members and merged them all in a single Word file which is uploaded under the name "02_ProjectRequirementsSecondDraft.pdf" in the "ProjectRequirements" directory.
 
 # **_Week 04_**
 
