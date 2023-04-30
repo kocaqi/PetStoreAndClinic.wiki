@@ -28,7 +28,7 @@ My job for the week was to provide the Use Case Diagrams of the project. Initial
 
 _[April 24th - April 30th, 2023]_
 
-[Weekly Report Goes here]
+No tasks were assigned for this week due to midterm exams.
 
 # **_Week 06_**
 
