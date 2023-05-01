@@ -28,7 +28,7 @@ My contribution to the project for this week was to do 3 of the changed user sce
 
 _[April 24th - April 30th, 2023]_
 
-[Weekly Report Goes here]
+No tasks were assigned for this week due to midterm exams.
 
 # **_Week 06_**
 
