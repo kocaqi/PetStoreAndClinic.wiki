@@ -16,14 +16,14 @@ My contribution for this week assigned by the group leader was to provide as man
 
 _[April 10th - April 16th, 2023]_
 
-My job assigned for week 03 was about user scenarios. As each member had about three of them I had: "Search for a user", "Delete a user" and "Apply medical information to a pet". For each of them I did a description, extension which is a detailed explanation of what each one does, and user cases. All of these is done to ensure that the final product or service is user-centered and meets the needs of the target audience.
+My job assigned for week 03 was about user scenarios. As each member had about three of them I had: "Search for a user", "Delete a user" and "Apply medical information to a pet". For each of them I did a description, extension which is a detailed explanation of what each one does, and user cases.
 
 # **_Week 04_**
 
 _[April 17th - April 23rd, 2023]_
 
-[Weekly Report Goes here]
-
+My contribution to the project for this week was to do 3 of the changed user scenarios(10,11,12).I provided their description, extension, user case and activity diagram which are also uploaded on "/Diagrams" folder. All of these is done to ensure that the final product or service is user-centered and meets the needs of the target audience.
+  
 # **_Week 05_**
 
 _[April 24th - April 30th, 2023]_
