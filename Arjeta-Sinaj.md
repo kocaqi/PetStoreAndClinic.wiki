@@ -20,13 +20,15 @@ My task was to create the project overview, purpose and scope of this specificat
 
 _[April 10th - April 16th, 2023]_
 
-[Weekly Report Goes here]
+Our team worked together this week to designate tasks for each member of our project. My tasks were to create 3 user scenarios: User logs in, User changes the password, View the manager's profile. 
+Attached to these user scenarios, I provided a short description for each, extension and user cases.
 
 # **_Week 04_**
 
 _[April 17th - April 23rd, 2023]_
 
-[Weekly Report Goes here]
+This week, our team decided to update the user scenarios of our project. My updated user scenarios were: User logs in, User views their profile, User edits their information.
+Attached to the user scenarios I was assigned, I provided a short description for each, extensions, user cases, and respective activity diagrams. 
 
 # **_Week 05_**
 
