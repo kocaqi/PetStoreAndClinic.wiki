@@ -33,7 +33,15 @@ This week I have worked with some scenarios. the scenarios were: "View the manag
 
 # **_Week 04_**
 
-_[April 17th - April 23rd, 2023]_
+Activity diagrams are a type of UML diagram used to model the flow of activities or processes within a system. They depict the sequence of steps or actions that occur during a process, including decisions, loops, and conditional logic.
+
+To illustrate this with the examples you provided:
+
+Edit User Activity Diagram: This diagram would depict the steps involved in editing an existing user account, such as prompting the user to enter their credentials, verifying their identity, allowing them to modify their account information, and then saving the changes to the system.
+
+Create New User Activity Diagram: This diagram would depict the steps involved in creating a new user account, such as gathering the necessary information from the user, validating that information, creating a new account record in the system, and sending a confirmation message to the user.
+
+Search User Activity Diagram: This diagram would depict the steps involved in searching for a user within the system, such as prompting the user to enter search criteria, querying the database for matching records, and displaying the results to the user.
 
 [Weekly Report Goes here]
 
