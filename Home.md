@@ -145,7 +145,7 @@ Secondly, we discussed the Data Flow Diagrams. Since there are five types of use
 * Romina Muraçi – provide DFDs for the manager;
 * Stela Brinja – provide DFDs for the administrator;
 
-**_Update:_** We decided to have a few changes in the diagrams' organization and work division. There will be only one DFD divided into three levels that will cover all the processes of the software. Arjeta, Megi, Romina, and Stela will work on the DFD, while the rest of the group will continue to work on what was assigned to them since the meeting.
+**_Update:_** We decided to have a few changes in the diagrams' organization and work division. There will be only one DFD divided into three levels that will cover all the processes of the software. Megi and Stela will work on the DFDs, while Arjeta and Romina will be assigned to work on sketches and file formats.
 
 # **_Week 07_**
 
