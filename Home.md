@@ -138,12 +138,14 @@ Secondly, we discussed the Data Flow Diagrams. Since there are five types of use
 **Tasks Assigned:** 
 * Albi Ceci – continue working with the frontend development of the software; provide DFDs for the Client;
 * Arjeta Sinaj – provide DFDs for the Receptionist;
-* Kledi Haxhimali – provide the sate diagrams for booking an appointment, for the client, and for the doctor;
+* Kledi Haxhimali – provide the state diagrams for booking an appointment, for the client, and for the doctor;
 * Kleo Kocaqi – start working on the backed development of the software;
-* Mauricio Spaho – provide the state diagrams for the receptionist, the manager, and for leaving a feedback;
+* Mauricio Spaho – provide the state diagrams for the receptionist, and the manager, and for leaving feedback;
 * Megi Ahmeti – provide DFDs for the doctor;
 * Romina Muraçi – provide DFDs for the manager;
 * Stela Brinja – provide DFDs for the administrator;
+
+**_Update:_** We decided to have a few changes in the diagrams' organization and work division. There will be only one DFD divided into three levels that will cover all the processes of the software. Arjeta, Megi, Romina, and Stela will work on the DFD, while the rest of the group will continue to work on what was assigned to them since the meeting.
 
 # **_Week 07_**
 
