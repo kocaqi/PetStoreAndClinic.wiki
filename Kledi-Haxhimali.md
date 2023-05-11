@@ -46,8 +46,30 @@ Search User Activity Diagram: This diagram would depict the steps involved in se
 [Weekly Report Goes here]
 
 # **_Week 05_**
+State diagrams, also known as state machines or finite state machines, represent the different states that an object or system can be in and the transitions between those states.
 
-_[April 24th - April 30th, 2023]_
+State Diagram for an Appointment:
+
+Idle: The initial state when an appointment is not booked.
+Booked: The appointment has been scheduled and confirmed.
+Cancelled: The appointment has been cancelled by either the client or the doctor.
+Done: The appointment has been completed.
+
+State Diagram for a Client:
+
+Active: The client is currently active and can interact with the system.
+Inactive: The client is temporarily inactive, but can become active again.
+Blocked: The client's access or privileges have been temporarily blocked.
+Deleted: The client's account has been permanently deleted.
+
+State Diagram for a Doctor:
+Active: The doctor is currently active and available for appointments. They are actively seeing patients and performing their duties.
+
+Inactive: The doctor is temporarily inactive. This state may occur when the doctor is on leave, vacation, or temporarily unavailable for appointments. The doctor can transition back to the Active state when they become available again.
+
+Blocked: The doctor's access or privileges have been temporarily blocked. This could be due to a disciplinary action, violation of policies, or any other reason that requires the doctor's access to be restricted for a temporary period. The doctor can transition back to the Active state once the blocking period is lifted.
+
+Deleted: The doctor's profile or account has been permanently deleted. This could happen if the doctor leaves the practice, retires, or if their account is closed for any other permanent reason. Once the account is deleted, there is no transition out of this state.
 
 [Weekly Report Goes here]
 
