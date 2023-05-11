@@ -71,14 +71,20 @@ Blocked: The doctor's access or privileges have been temporarily blocked. This c
 
 Deleted: The doctor's profile or account has been permanently deleted. This could happen if the doctor leaves the practice, retires, or if their account is closed for any other permanent reason. Once the account is deleted, there is no transition out of this state.
 
-[Weekly Report Goes here]
 
 # **_Week 06_**
 
 _[May 1st - May 7th, 2023]_
 
-[Weekly Report Goes here]
+A component diagram is a type of UML (Unified Modeling Language) diagram that illustrates the structure and organization of software components in a system. It represents the high-level components and their relationships within a system. Each component represents a modular unit of the system that encapsulates its own functionality.
 
+Pet Clinic Component:
+
+Appointment: Handles the scheduling and management of appointments for pet owners and doctors.
+Doctor: Represents the doctors working at the pet clinic.
+Medical Records: Manages medical records and history of pets treated at the clinic.
+Patient: Represents the pets being treated at the clinic.
+Payment System: Handles payment processing for clinic services, such as consultations and treatments.
 # **_Week 07_**
 
 _[May 8th - May 14th, 2023]_
