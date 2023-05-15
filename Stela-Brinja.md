@@ -28,7 +28,7 @@ During week 4 we reviewed the existing user scenarios and decided to change some
 
 _[April 24th - April 30th, 2023]_
 
-[Weekly Report Goes here]
+No tasks were assigned for this week due to midterm exams.
 
 # **_Week 06_**
 
