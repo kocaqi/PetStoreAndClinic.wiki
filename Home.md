@@ -153,6 +153,8 @@ _[May 8th - May 14th, 2023]_
 
 All team members were assigned some of the last diagrams for this project (work division clearly stated in Meeting Report n.o. 07). Also, the review for the work done in the previous weeks.
 
+**_Update:_** All members delivered their work on time and the job was well done.
+
 # **_Week 08_**
 
 _[May 15th - May 21st, 2023]_
