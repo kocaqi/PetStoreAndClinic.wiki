@@ -159,7 +159,7 @@ All team members were assigned some of the last diagrams for this project (work 
 
 _[May 15th - May 21st, 2023]_
 
-[Weekly Report Goes here]
+This week was decided to be a week of rest for all team members before starting hard revision next week.
 
 # **_Week 09_**
 
