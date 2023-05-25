@@ -165,7 +165,7 @@ This week was decided to be a week of rest for all team members before starting 
 
 _[May 22nd - May 28th, 2023]_
 
-[Weekly Report Goes here]
+All team members are asked to review their work since the start of this project and rapport any necessary changes.
 
 # **_Week 10_**
 
