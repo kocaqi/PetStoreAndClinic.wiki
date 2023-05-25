@@ -1,16 +1,16 @@
-Welcome to the PetStoreAndClinic wiki!
+Welcome to the PetStoreAndClinic Wiki!
 
 # **_Week 01_**
 
 _[March 27th - April 2nd, 2023]_
 
-During the first week, no tasks were assigned to any member of the group specifically, but rather it was a week of discussion regarding what software we were going to build, the name of the software, what will be included in it, a name for the group and a group logo. After a week of discussions, we decided that we were going to build a website that can be used to manage a Veterinarian Hospital. We decided on the different roles and what each user has permission to do in general. The name of the Project will be PetStoreAndClinic. The name for the group was decided to be "Byte Squad" and a logo was also provided, which is uploaded. More details on the project will be discussed in the upcoming weeks. Also, some details are posted in the ReadME file. 
+During the first week, no tasks were assigned to any member of the group specifically, but rather it was a week of discussion regarding what software we were going to build, the name of the software, what will be included in it, a name for the group and a group logo. After a week of discussions, we decided that we were going to build a website that could be used to manage a Veterinarian Hospital. We decided on the different roles and what each user has permission to do in general. The name of the Project will be PetStoreAndClinic. The name for the group was decided to be "Byte Squad" and a logo was also provided, which is uploaded. More details on the project will be discussed in the upcoming weeks. Also, some details are posted in the ReadME file. 
 
 # **_Week 02_**
 
 _[April 3rd - April 9th, 2023]_
 
-After having been presented to some project requirements, we gathered to discuss upon them and divided the work for this week as follows:
+After having been presented with some project requirements, we gathered to discuss them and divided the work for this week as follows:
 * Albi Ceci – start working with the front-end development of the project.
 * Arjeta Sinaj – Project Overview; Purpose and Scope of this Specification; Product/Service Description; Product Context.
 * Kledi Haxhimali – User Characteristics; Assumptions; Constraints; Dependencies.
@@ -64,7 +64,7 @@ Each team member, except Albi Ceci who will once again work on the front-end dev
 * Romina Muraçi – Work on user scenarios 16, 17, and 18.
 * Stela Brinja – Work on user scenarios 19, 20, and 21.
 
-**_Update:_** Some group members delivered their work very late, therefore the upload of the user case tables was impossible. However, all the works were delivered before the weekly presentation in class and the job was well done.
+**_Update:_** Some group members delivered their work very late, so uploading the user case tables was impossible. However, all the work was delivered before the weekly presentation in class and the job was well done.
 
 # **_Week 04_**
 
@@ -138,7 +138,7 @@ Secondly, we discussed the Data Flow Diagrams. Since there are five types of use
 **Tasks Assigned:** 
 * Albi Ceci – continue working with the frontend development of the software; provide DFDs for the Client;
 * Arjeta Sinaj – provide DFDs for the Receptionist;
-* Kledi Haxhimali – provide the state diagrams for booking an appointment, for the client, and for the doctor;
+* Kledi Haxhimali – provide the state diagrams for booking an appointment, for the client, and the doctor;
 * Kleo Kocaqi – start working on the backed development of the software;
 * Mauricio Spaho – provide the state diagrams for the receptionist, and the manager, and for leaving feedback;
 * Megi Ahmeti – provide DFDs for the doctor;
@@ -151,7 +151,7 @@ Secondly, we discussed the Data Flow Diagrams. Since there are five types of use
 
 _[May 8th - May 14th, 2023]_
 
-[Weekly Report Goes here]
+All team members were assigned some of the last diagrams for this project (work division clearly stated in Meeting Report n.o. 07). Also, the review for the work done in the previous weeks.
 
 # **_Week 08_**
 
