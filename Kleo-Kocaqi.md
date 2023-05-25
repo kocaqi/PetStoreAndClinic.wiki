@@ -34,19 +34,19 @@ No tasks were assigned for this week due to midterm exams.
 
 _[May 1st - May 7th, 2023]_
 
-[Weekly Report Goes here]
+During this week I started working on the backend development of the software. I created the main entities, their repositories extending the JpaRepository class, their service classes and their controller classes. I also did some work on the security and Swagger configurations.
 
 # **_Week 07_**
 
 _[May 8th - May 14th, 2023]_
 
-[Weekly Report Goes here]
+During this week I continued to do some work on security issues and the swagger configurations. Mostly, I did some research upon them and did less code, which I will obviously try to do in the following weeks.
 
 # **_Week 08_**
 
 _[May 15th - May 21st, 2023]_
 
-[Weekly Report Goes here]
+This was a day of rest and tranquillity for me since we all decided to have a week of rest since all the heave work of the project.
 
 # **_Week 09_**
 
