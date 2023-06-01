@@ -12,18 +12,6 @@ _[April 3rd - April 9th, 2023]_
 
 During the process of determining the software that we were going to build, we identified several factors that would impact the development and implementation of the project. This week my job was the user characteristics, assumptions, constraints, and dependencies that were identified during the planning phase.
 
-User Characteristics:
-To design a software that meets the needs of its intended users, it is important to identify the characteristics of those users.
-
-Assumptions:
-As with any project, assumptions were made based on the available information and knowledge at the time. We assumed that our users have a basic understanding of technology and are comfortable using online platforms. 
-
-Constraints:
-Several constraints were identified during the planning phase, which included time and budget limitations. 
-
-Dependencies:
-Several dependencies were identified that would impact the development and implementation of the project. One major dependency was the availability of relevant data and information to populate the software. 
-
 
 # **_Week 03_**
 
