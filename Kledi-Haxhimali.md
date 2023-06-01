@@ -49,19 +49,17 @@ During this week I have to work with some sequence diagrams. The diagrams I have
 
 _[May 8th - May 14th, 2023]_
 
-[Weekly Report Goes here]
+During this week I have to work with collaboration diagram and object diagram
 
 # **_Week 08_**
 
 Fixing and reworking diagrams.
 
-[Weekly Report Goes here]
 
 # **_Week 09_**
 
 Fixing and reworking diagrams.
 
-[Weekly Report Goes here]
 
 # **_Week 10_**
 
