@@ -33,58 +33,18 @@ This week I have worked with some scenarios. the scenarios were: "View the manag
 
 # **_Week 04_**
 
-Activity diagrams are a type of UML diagram used to model the flow of activities or processes within a system. They depict the sequence of steps or actions that occur during a process, including decisions, loops, and conditional logic.
-
-To illustrate this with the examples you provided:
-
-Edit User Activity Diagram: This diagram would depict the steps involved in editing an existing user account, such as prompting the user to enter their credentials, verifying their identity, allowing them to modify their account information, and then saving the changes to the system.
-
-Create New User Activity Diagram: This diagram would depict the steps involved in creating a new user account, such as gathering the necessary information from the user, validating that information, creating a new account record in the system, and sending a confirmation message to the user.
-
-Search User Activity Diagram: This diagram would depict the steps involved in searching for a user within the system, such as prompting the user to enter search criteria, querying the database for matching records, and displaying the results to the user.
+During this week I have to work with some activity diagrams. The diagrams I have to work to was activity diagrams to create new users, to search user and to edit user.
 
 [Weekly Report Goes here]
 
 # **_Week 05_**
-State diagrams, also known as state machines or finite state machines, represent the different states that an object or system can be in and the transitions between those states.
-
-State Diagram for an Appointment:
-
-Idle: The initial state when an appointment is not booked.
-Booked: The appointment has been scheduled and confirmed.
-Cancelled: The appointment has been cancelled by either the client or the doctor.
-Done: The appointment has been completed.
-
-State Diagram for a Client:
-
-Active: The client is currently active and can interact with the system.
-Inactive: The client is temporarily inactive, but can become active again.
-Blocked: The client's access or privileges have been temporarily blocked.
-Deleted: The client's account has been permanently deleted.
-
-State Diagram for a Doctor:
-Active: The doctor is currently active and available for appointments. They are actively seeing patients and performing their duties.
-
-Inactive: The doctor is temporarily inactive. This state may occur when the doctor is on leave, vacation, or temporarily unavailable for appointments. The doctor can transition back to the Active state when they become available again.
-
-Blocked: The doctor's access or privileges have been temporarily blocked. This could be due to a disciplinary action, violation of policies, or any other reason that requires the doctor's access to be restricted for a temporary period. The doctor can transition back to the Active state once the blocking period is lifted.
-
-Deleted: The doctor's profile or account has been permanently deleted. This could happen if the doctor leaves the practice, retires, or if their account is closed for any other permanent reason. Once the account is deleted, there is no transition out of this state.
-
+[This week was the Midterm Exams week, so nothing was assigned to me during this week]
 
 # **_Week 06_**
 
-_[May 1st - May 7th, 2023]_
+During this week I have to work with some sequence diagrams. The diagrams I have to work to was sequence diagrams for doctor, patient and an appointment.
 
-A component diagram is a type of UML (Unified Modeling Language) diagram that illustrates the structure and organization of software components in a system. It represents the high-level components and their relationships within a system. Each component represents a modular unit of the system that encapsulates its own functionality.
 
-Pet Clinic Component:
-
-Appointment: Handles the scheduling and management of appointments for pet owners and doctors.
-Doctor: Represents the doctors working at the pet clinic.
-Medical Records: Manages medical records and history of pets treated at the clinic.
-Patient: Represents the pets being treated at the clinic.
-Payment System: Handles payment processing for clinic services, such as consultations and treatments.
 # **_Week 07_**
 
 _[May 8th - May 14th, 2023]_
@@ -99,7 +59,9 @@ Fixing and reworking diagrams.
 
 # **_Week 09_**
 
-_[May 22nd - May 28th, 2023]_
+During this week I provide Sequence Diagram for logout, Collaboration Diagram for appointment, and Idea
+Flow Diagram for the Doctor
+
 
 [Weekly Report Goes here]
 
