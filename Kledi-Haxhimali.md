@@ -93,7 +93,7 @@ _[May 8th - May 14th, 2023]_
 
 # **_Week 08_**
 
-_[May 15th - May 21st, 2023]_
+Fixing and reworking diagrams.
 
 [Weekly Report Goes here]
 
