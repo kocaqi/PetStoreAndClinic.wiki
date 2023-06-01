@@ -59,9 +59,7 @@ Fixing and reworking diagrams.
 
 # **_Week 09_**
 
-During this week I provide Sequence Diagram for logout, Collaboration Diagram for appointment, and Idea
-Flow Diagram for the Doctor
-
+Fixing and reworking diagrams.
 
 [Weekly Report Goes here]
 
@@ -69,7 +67,8 @@ Flow Diagram for the Doctor
 
 _[May 29th - June 4th, 2023]_
 
-[Weekly Report Goes here]
+During this week I provide Sequence Diagram for logout, Collaboration Diagram for appointment, and Idea
+Flow Diagram for the Doctor
 
 # **_Week 11_**
 
