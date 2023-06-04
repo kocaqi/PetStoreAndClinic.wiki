@@ -34,25 +34,26 @@ No tasks were assigned for this week due to midterm exams.
 
 _[May 1st - May 7th, 2023]_
 
-[Weekly Report Goes here]
+In week 6, we discussed State and Data Flow Diagrams. Since there are five types of users in our software, there should be 15 Data Flow Diagrams, three for each user (DFD0, DFD1, and DFD2 for each). I provided Data Flow Diagrams for the doctor.
 
 # **_Week 07_**
 
 _[May 8th - May 14th, 2023]_
 
-[Weekly Report Goes here]
+After evaluating each other's work for the week, we decided to update Data Flow Diagrams. There will be only one DFD divided into three levels that will cover all the processes of the software. We worked together with Stela and provided 0,1 and 2 levels.
 
 # **_Week 08_**
 
 _[May 15th - May 21st, 2023]_
 
-[Weekly Report Goes here]
+On week 08 me and Stela discussed if we could make any final change on the previous work and diagrams. We delivered our work on time and well done. This was the task for the week.
 
 # **_Week 09_**
 
 _[May 22nd - May 28th, 2023]_
 
-[Weekly Report Goes here]
+This week was decided to be a week of rest for all team members before starting hard revision next week.
+
 
 # **_Week 10_**
 
