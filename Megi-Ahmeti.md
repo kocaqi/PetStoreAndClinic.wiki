@@ -46,13 +46,13 @@ After evaluating each other's work for the week, we decided to update Data Flow 
 
 _[May 15th - May 21st, 2023]_
 
-On week 08 me and Stela discussed if we could make any final change on the previous work and diagrams. We delivered our work on time and well done. This was the task for the week.
+This week was decided to be a week of rest for all team members before starting hard revision next week.
 
 # **_Week 09_**
 
 _[May 22nd - May 28th, 2023]_
 
-This week was decided to be a week of rest for all team members before starting hard revision next week.
+All team members are asked to review their work since the start of this project and rapport any necessary changes.
 
 
 # **_Week 10_**
