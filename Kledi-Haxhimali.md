@@ -60,4 +60,4 @@ Flow Diagram for the Doctor
 
 _[June 5th - June 11th, 2023]_
 
-[Weekly Report Goes here]
+The last hand. Overview
