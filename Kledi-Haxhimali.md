@@ -21,7 +21,7 @@ This week I have worked with some scenarios. the scenarios were: "View the manag
 
 # **_Week 04_**
 
-During this week I have to work with some activity diagrams. The diagrams I have to work to was activity diagrams to create new users, to search user and to edit user.
+During this week I have worked with some activity diagrams. The diagrams I have worked on were activity diagrams to create new users, to search user and to edit user.
 
 [Weekly Report Goes here]
 
@@ -30,14 +30,14 @@ During this week I have to work with some activity diagrams. The diagrams I have
 
 # **_Week 06_**
 
-During this week I have to work with some sequence diagrams. The diagrams I have to work to was sequence diagrams for doctor, patient and an appointment.
+During this week I have worked with some sequence diagrams. The diagrams I have worked on were sequence diagrams for doctor, patient and an appointment.
 
 
 # **_Week 07_**
 
 _[May 8th - May 14th, 2023]_
 
-During this week I have to work with component diagram and object diagram
+During this week I have worked with component diagram and object diagram
 
 # **_Week 08_**
 
