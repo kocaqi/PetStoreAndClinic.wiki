@@ -37,7 +37,7 @@ During this week I have to work with some sequence diagrams. The diagrams I have
 
 _[May 8th - May 14th, 2023]_
 
-During this week I have to work with collaboration diagram and object diagram
+During this week I have to work with component diagram and object diagram
 
 # **_Week 08_**
 
