@@ -171,10 +171,10 @@ All team members are asked to review their work since the start of this project 
 
 _[May 29th - June 4th, 2023]_
 
-[Weekly Report Goes here]
+A careful review to the work done by far was done. All the changes are uploaded.
 
 # **_Week 11_**
 
 _[June 5th - June 11th, 2023]_
 
-[Weekly Report Goes here]
+Presentation week...
