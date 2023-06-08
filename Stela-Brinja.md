@@ -34,34 +34,32 @@ No tasks were assigned for this week due to midterm exams.
 
 _[May 1st - May 7th, 2023]_
 
-[Weekly Report Goes here]
+After the first meeting we had come to the conclusion that we needed to a create a DFD for each user, but later in the week, this was ruled out as we further studied the topic. Only three DFD are needed, one for each level. I and Megi were assigned these diagrams and started working on them.
 
 # **_Week 07_**
 
 _[May 8th - May 14th, 2023]_
 
-[Weekly Report Goes here]
-
+I continued working on the Data Flow Diagrams with Megi.
 # **_Week 08_**
 
 _[May 15th - May 21st, 2023]_
 
-[Weekly Report Goes here]
-
+It was decided that this week was left to review our work up until now and make some small changes.
 # **_Week 09_**
 
 _[May 22nd - May 28th, 2023]_
 
-[Weekly Report Goes here]
+This week I was assigned Sequence Diagrams 01, 03 and 05 and their respective diagrams.
 
 # **_Week 10_**
 
 _[May 29th - June 4th, 2023]_
 
-[Weekly Report Goes here]
+This week I reviewed my work and the work of my fellow group members.
 
 # **_Week 11_**
 
 _[June 5th - June 11th, 2023]_
 
-[Weekly Report Goes here]
+Presentation week.
