@@ -46,22 +46,22 @@ During this week I continued to do some work on security issues and the swagger 
 
 _[May 15th - May 21st, 2023]_
 
-This was a day of rest and tranquillity for me since we all decided to have a week of rest since all the heave work of the project.
+This was a day of rest and tranquility for me since we all decided to have a week of rest since all the heave work of the project.
 
 # **_Week 09_**
 
 _[May 22nd - May 28th, 2023]_
 
-[Weekly Report Goes here]
+As I continued my work with the backend development of the project, I also did some careful review of the work done by far and did the necessary changes.
 
 # **_Week 10_**
 
 _[May 29th - June 4th, 2023]_
 
-[Weekly Report Goes here]
+This week was dedicated to finishing the software development of the project. Along with my team friend Albi, we collaborated to connect the front-end and back-end sides.
 
 # **_Week 11_**
 
 _[June 5th - June 11th, 2023]_
 
-[Weekly Report Goes here]
+Presentation week...
