@@ -33,41 +33,40 @@ Attached to the user scenarios I was assigned, I provided a short description fo
 # **_Week 05_**
 
 _[April 24th - April 30th, 2023]_
-
-[Weekly Report Goes here]
+During this week there was no task assigned  due to midterm exams.
 
 # **_Week 06_**
 
 _[May 1st - May 7th, 2023]_
 
-[Weekly Report Goes here]
+During this week I worked with Romina for the sketches.
 
 # **_Week 07_**
 
 _[May 8th - May 14th, 2023]_
 
-[Weekly Report Goes here]
+During this week, we worked again for the sketches
 
 # **_Week 08_**
 
 _[May 15th - May 21st, 2023]_
 
-[Weekly Report Goes here]
+No task assigned as a group.
 
 # **_Week 09_**
 
 _[May 22nd - May 28th, 2023]_
 
-[Weekly Report Goes here]
+During this week, all the member of the groups were assigned to review the work done untik now and report the neccessary changes.
 
 # **_Week 10_**
 
 _[May 29th - June 4th, 2023]_
 
-[Weekly Report Goes here]
+During this week I worked for sequence diagram and collaboration diagrams of 09. I also prepared the Idea Flow Diagram for the Receptionist.
 
 # **_Week 11_**
 
 _[June 5th - June 11th, 2023]_
 
-[Weekly Report Goes here]
+Presentation week.
