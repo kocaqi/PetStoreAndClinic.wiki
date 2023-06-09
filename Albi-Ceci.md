@@ -22,46 +22,46 @@ This week I work on setting up logic for different user roles. I decided we woul
 
 _[April 17th - April 23rd, 2023]_
 
-[Weekly Report Goes here]
+This week I focused on setting up common components that will be used in this WebApp, stuff like Hover Buttons or Container, and also making them easily editable.
 
 # **_Week 05_**
 
 _[April 24th - April 30th, 2023]_
 
-[Weekly Report Goes here]
+This Week was off due to MidTerms.
 
 # **_Week 06_**
 
 _[May 1st - May 7th, 2023]_
 
-[Weekly Report Goes here]
+This week I worked on creating a client listing page on the frontend and Data Flow Diagram Level 0.
 
 # **_Week 07_**
 
 _[May 8th - May 14th, 2023]_
 
-[Weekly Report Goes here]
+This week I worked on DataBase Schema Diagram, Entity Relation Diagram and Class Diagram.
 
 # **_Week 08_**
 
 _[May 15th - May 21st, 2023]_
 
-[Weekly Report Goes here]
+This week was off for all team members.
 
 # **_Week 09_**
 
 _[May 22nd - May 28th, 2023]_
 
-[Weekly Report Goes here]
+I reviewed the worked I had done so far and also created Pet listing page and Doctor Listing page.
 
 # **_Week 10_**
 
 _[May 29th - June 4th, 2023]_
 
-[Weekly Report Goes here]
+This week I provided the Idea Flow Diagram for the Client.
 
 # **_Week 11_**
 
 _[June 5th - June 11th, 2023]_
 
-[Weekly Report Goes here]
+Presentation week...
