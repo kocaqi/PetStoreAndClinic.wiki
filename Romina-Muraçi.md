@@ -27,46 +27,46 @@ Overall we  presented the user scenarios for the software system. The team will 
 
 _[April 17th - April 23rd, 2023]_
 
-[Weekly Report Goes here]
+During this week there was a re-distribution of the User Scenarios. I provided again the detailed descripton for each of them and also provided the Activity Diagram for each user scenario.
 
 # **_Week 05_**
 
 _[April 24th - April 30th, 2023]_
 
-[Weekly Report Goes here]
+This week was Midterm Exams Period and no tasks were assigned.
 
 # **_Week 06_**
 
 _[May 1st - May 7th, 2023]_
 
-[Weekly Report Goes here]
+During this week I worked with Arjeta with the first part of Sketches.
 
 # **_Week 07_**
 
 _[May 8th - May 14th, 2023]_
 
-[Weekly Report Goes here]
+Due to heavy work flow, me and Arjeta continued to work with the Sketches.
 
 # **_Week 08_**
 
 _[May 15th - May 21st, 2023]_
 
-[Weekly Report Goes here]
+During this week we had a small break and no tasks were assigned.
 
 # **_Week 09_**
 
 _[May 22nd - May 28th, 2023]_
 
-[Weekly Report Goes here]
+During this week I and other team members were assigned to review our work and raport necessary changes.
 
 # **_Week 10_**
 
 _[May 29th - June 4th, 2023]_
 
-[Weekly Report Goes here]
+During this week I worked with the sequence diagram & collaboration diagram for 04 . Also i did the idea flow diagram for aadministrator.
 
 # **_Week 11_**
 
 _[June 5th - June 11th, 2023]_
 
-[Weekly Report Goes here]
+Presentation week of the project.
